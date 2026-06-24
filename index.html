@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frontend Engineering Showcase | Internship Assignment</title>
+  <!-- Google Fonts: Plus Jakarta Sans for UI, Outfit for Headings, Fira Code for code blocks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=1.0.1">
+</head>
+
+<body>
+  <!-- Background Decorative Glowing Blobs -->
+  <div class="glow-blob blob-1"></div>
+  <div class="glow-blob blob-2"></div>
+
+  <div class="app-container">
+    <!-- Sidebar Navigation -->
+    <aside class="app-sidebar">
+      <div class="sidebar-brand">
+        <div class="sidebar-brand-logo">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="6" width="20" height="12" rx="2" stroke="currentColor" stroke-width="2" />
+            <path d="M12 2V6M12 18V22" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            <path d="M6 12H18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </div>
+        <div class="brand-info">
+          <h1>Showcase</h1>
+          <span>Vanilla JS Suite</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <button class="nav-btn active" data-tab="task1">
+          <span class="nav-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="7" height="7"></rect>
+              <rect x="14" y="3" width="7" height="7"></rect>
+              <rect x="14" y="14" width="7" height="7"></rect>
+              <rect x="3" y="14" width="7" height="7"></rect>
+            </svg>
+          </span>
+          <span class="nav-text">Exclusive Privileges</span>
+          <span class="nav-badge">Task 1</span>
+        </button>
+
+        <button class="nav-btn" data-tab="task2">
+          <span class="nav-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+            </svg>
+          </span>
+          <span class="nav-text">Video Chapters</span>
+          <span class="nav-badge">Task 2</span>
+        </button>
+
+        <button class="nav-btn" data-tab="task3">
+          <span class="nav-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3">
+              </path>
+            </svg>
+          </span>
+          <span class="nav-text">Lead Capture Overlay</span>
+          <span class="nav-badge">Task 3</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="dev-profile">
+          <div class="dev-avatar">SK</div>
+          <div class="dev-meta">
+            <span class="dev-name">Subham Kewat</span>
+            <span class="dev-title">Frontend Intern</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="app-content">
+      <!-- Top Mobile Navigation Header -->
+      <header class="mobile-header">
+        <div class="mobile-brand">
+          <div class="brand-logo">SK</div>
+          <h2>Showcase</h2>
+        </div>
+        <button class="menu-toggle" id="menuToggle">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </header>
+
+      <!-- Task 1 Content -->
+      <section id="task1" class="task-section active">
+        <div class="section-header">
+          <div class="header-main">
+            <span class="section-tag">Task 1</span>
+            <h2>Exclusive Privileges Carousel</h2>
+            <p class="section-desc">A pixel-perfect replica of the 3D visual Coverflow carousel from the ICICI campaign,
+              built entirely from scratch with vanilla CSS 3D transforms and touch/swipe event handlers.</p>
+          </div>
+        </div>
+
+        <!-- ICICI Wavy Beige Carousel Box -->
+        <div class="replica-container">
+          <div class="replica-frame">
+            <h3 class="replica-heading">Exclusive Privileges</h3>
+
+            <div class="coverflow-container">
+              <button class="carousel-arrow arrow-prev" aria-label="Previous Slide">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+              </button>
+
+              <div class="coverflow-slider" id="coverflowSlider">
+                <!-- Slide 1: BookMyShow -->
+                <div class="slider-card" data-index="0">
+                  <div class="card-inner">
+                    <div class="card-top">
+                      <span class="offer-title">ENJOY BENEFITS</span>
+                      <span class="offer-subtitle">worth up to</span>
+                      <span class="offer-value">₹500/- off*</span>
+                      <span class="offer-subtext">on your tickets.</span>
+                    </div>
+                    <div class="card-bottom">
+                      <div class="brand-logo bms-logo">
+                        <svg viewBox="0 0 120 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <!-- BMS red circle logo and text -->
+                          <ellipse cx="20" cy="20" rx="14" ry="14" fill="#DF1532" />
+                          <path d="M16 13C16 13 22 10 24 15C26 20 21 27 21 27" stroke="white" stroke-width="2.5"
+                            stroke-linecap="round" />
+                          <circle cx="21" cy="18" r="2" fill="white" />
+                          <text x="42" y="24" fill="#1F2229" font-family="'Plus Jakarta Sans', sans-serif"
+                            font-weight="800" font-size="14" letter-spacing="-0.5">bookmyshow</text>
+                        </svg>
+                      </div>
+                      <span class="card-footnote">*available on selected cards</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Slide 2: Apple Offer -->
+                <div class="slider-card" data-index="1">
+                  <div class="card-inner">
+                    <div class="card-top">
+                      <span class="offer-title">Avail</span>
+                      <span class="offer-value highlighted">APPLE OFFER</span>
+                      <span class="offer-subtitle">with up to</span>
+                      <span class="offer-value">₹7,000/- off</span>
+                    </div>
+                    <div class="card-bottom">
+                      <div class="brand-logo apple-logo">
+                        <svg viewBox="0 0 100 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <!-- Apple icon and text -->
+                          <path
+                            d="M16.5 19.5C16.5 14.5 20.2 12 20.3 11.9C18 8.6 14.5 8.1 13.3 8C10.3 7.7 7.4 9.8 5.9 9.8C4.3 9.8 2 8.1 0.4 8.1C-2.7 8.1 -5.6 10.3 -7.2 13.1C-10.4 18.7 -8 27 -5 31.4C-3.5 33.6 -1.8 36 -0.6 35.9C1.8 35.8 2.7 34.3 5.6 34.3C8.5 34.3 9.4 35.9 11.8 35.9C14.3 35.9 15.8 33.7 17.3 31.5C19.1 28.8 19.8 26.2 19.9 26.1C19.8 26 16.5 24.7 16.5 19.5Z"
+                            fill="#1F2229" transform="translate(18, 2)" />
+                          <path
+                            d="M12.9 5.3C14.2 3.7 15.1 1.5 14.8 0C13 0.1 10.7 1.2 9.4 2.8C8.3 4.1 7.4 6.3 7.7 7.7C9.7 7.9 11.7 6.7 12.9 5.3Z"
+                            fill="#1F2229" transform="translate(18, 2)" />
+                          <text x="45" y="24" fill="#1F2229" font-family="'Plus Jakarta Sans', sans-serif"
+                            font-weight="700" font-size="16">Store</text>
+                        </svg>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Slide 3: Ixigo -->
+                <div class="slider-card" data-index="2">
+                  <div class="card-inner">
+                    <div class="card-top">
+                      <span class="offer-title">Get</span>
+                      <span class="offer-value highlighted">ACTIVATION VOUCHER</span>
+                      <span class="offer-subtitle">with</span>
+                      <span class="offer-value">Flat ₹1,200/- off.</span>
+                    </div>
+                    <div class="card-bottom">
+                      <div class="brand-logo ixigo-logo">
+                        <svg viewBox="0 0 100 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <!-- Ixigo logo orange/white style -->
+                          <rect x="5" y="10" width="20" height="20" rx="4" fill="#FF5E1F" />
+                          <path d="M10 18L13 23L20 13" stroke="white" stroke-width="2.5" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                          <text x="32" y="26" fill="#FF5E1F" font-family="'Plus Jakarta Sans', sans-serif"
+                            font-weight="800" font-size="18">ixigo</text>
+                        </svg>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Slide 4: Reliance Digital -->
+                <div class="slider-card" data-index="3">
+                  <div class="card-inner">
+                    <div class="card-top">
+                      <span class="offer-title">Get</span>
+                      <span class="offer-value highlighted">ACTIVATION VOUCHER</span>
+                      <span class="offer-subtitle">with up to</span>
+                      <span class="offer-value">₹1,500/- off*.</span>
+                    </div>
+                    <div class="card-bottom">
+                      <div class="brand-logo reliance-logo">
+                        <svg viewBox="0 0 120 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <!-- Reliance Digital style blue block -->
+                          <rect width="120" height="30" rx="3" fill="#E21D26" />
+                          <text x="8" y="20" fill="white" font-family="'Plus Jakarta Sans', sans-serif"
+                            font-weight="800" font-size="11" letter-spacing="0.5">reliance digital</text>
+                        </svg>
+                      </div>
+                      <span class="card-footnote">*T&C Apply</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <button class="carousel-arrow arrow-next" aria-label="Next Slide">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </button>
+            </div>
+
+            <!-- Custom Dots indicator -->
+            <div class="carousel-dots" id="carouselDots">
+              <span class="dot active" data-index="0"></span>
+              <span class="dot" data-index="1"></span>
+              <span class="dot" data-index="2"></span>
+              <span class="dot" data-index="3"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Technical Analysis Area -->
+        <div class="tech-notes">
+          <div class="notes-header">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+              <polyline points="10 9 9 9 8 9"></polyline>
+            </svg>
+            <h3>Technical Approach & Design Decisions</h3>
+          </div>
+          <div class="notes-grid">
+            <div class="note-card">
+              <h4>Custom 3D Coverflow Math</h4>
+              <p>Built directly with Vanilla JS to avoid the weight of third-party libraries (like Swiper.js).
+                Perspective and rotations are computed based on card indexes and delta offset from the active center.
+                Transitions use custom cubic-beziers for smooth organic momentum.</p>
+            </div>
+            <div class="note-card">
+              <h4>Gestural Event Architecture</h4>
+              <p>Supports full touch drag gestures for mobile screens and mouse click-and-drag for desktops. Drag events
+                calculate velocity vectors to prevent unwanted slide skips, updating active states on release.</p>
+            </div>
+            <div class="note-card">
+              <h4>Responsive Optimization</h4>
+              <p>CSS transforms dynamically scale down translate distances and 3D rotations on viewport widths below
+                768px, ensuring that preview cards do not overflow the edges of mobile viewports.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Task 2 Content -->
+      <section id="task2" class="task-section">
+        <div class="section-header">
+          <div class="header-main">
+            <span class="section-tag">Task 2</span>
+            <h2>Interactive Video Chapters Carousel</h2>
+            <p class="section-desc">Embedded YouTube media carousel integrated with the official YouTube Iframe Player
+              API. Chapters dynamically highlight as the playhead moves, and clicking chapters seeks the video directly.
+            </p>
+          </div>
+        </div>
+
+        <div class="task-grid">
+          <!-- Video Section Left Column -->
+          <div class="player-column">
+            <!-- Video Switcher Tab Header -->
+            <div class="video-switcher">
+              <button class="video-tab active" data-vid-index="0">
+                <span class="v-num">01</span>
+                <span class="v-title">Web Design Trends</span>
+              </button>
+              <button class="video-tab" data-vid-index="1">
+                <span class="v-num">02</span>
+                <span class="v-title">Vite 6 Launch</span>
+              </button>
+              <button class="video-tab" data-vid-index="2">
+                <span class="v-num">03</span>
+                <span class="v-title">Clean Code Rules</span>
+              </button>
+            </div>
+
+            <!-- YouTube Video Wrapper -->
+            <div class="player-wrapper">
+              <div id="youtubePlayer1"></div>
+            </div>
+          </div>
+
+          <!-- Chapters Section Right Column -->
+          <div class="chapters-column">
+            <div class="panel-header">
+              <h3>Video Chapters</h3>
+              <span class="chapters-count" id="chapterCount">4 Chapters</span>
+            </div>
+            <div class="chapters-list" id="chaptersList">
+              <!-- Dynamically populated via app.js -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Automated Chapter Generator Widget -->
+        <div class="generator-box">
+          <div class="generator-header">
+            <div class="gen-badge">AI Assistant</div>
+            <h3>Automated Chapter Generator</h3>
+            <p>Input a YouTube URL to automatically analyze semantic shifts, parse video content, and export functional
+              code snippets.</p>
+          </div>
+
+          <div class="generator-body">
+            <div class="input-row">
+              <input type="text" id="ytUrlInput"
+                placeholder="Enter YouTube URL (e.g., https://www.youtube.com/watch?v=..."
+                value="https://www.youtube.com/watch?v=RJTCAL1DRro">
+              <button class="btn-primary" id="btnGenerateChapters">
+                <span>Generate Chapters</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+              </button>
+            </div>
+
+            <!-- Terminal Analysis Logs (Visible during generation) -->
+            <div class="terminal-logs" id="terminalLogs" style="display: none;">
+              <div class="terminal-header">
+                <span class="term-dot dot-red"></span>
+                <span class="term-dot dot-yellow"></span>
+                <span class="term-dot dot-green"></span>
+                <span class="term-title">ai-chapter-analysis.log</span>
+              </div>
+              <div class="terminal-body" id="terminalLogBody">
+                <!-- Log entries added dynamically -->
+              </div>
+            </div>
+
+            <!-- Output Block -->
+            <div class="generator-output" id="generatorOutput" style="display: none;">
+              <div class="output-tabs">
+                <button class="out-tab active" data-output="preview">Visual Preview</button>
+                <button class="out-tab" data-output="html">HTML Structure</button>
+                <button class="out-tab" data-output="js">JS Integration</button>
+              </div>
+
+              <div class="output-content">
+                <!-- Preview Panel -->
+                <div id="outputPreview" class="output-panel active">
+                  <div class="preview-chapters-list" id="previewChaptersList"></div>
+                </div>
+
+                <!-- HTML Code Panel -->
+                <div id="outputHtml" class="output-panel">
+                  <pre><code class="language-html" id="codeHtml"></code></pre>
+                  <button class="btn-copy" data-target="codeHtml">Copy Code</button>
+                </div>
+
+                <!-- JS Code Panel -->
+                <div id="outputJs" class="output-panel">
+                  <pre><code class="language-js" id="codeJs"></code></pre>
+                  <button class="btn-copy" data-target="codeJs">Copy Code</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Technical Analysis Area -->
+        <div class="tech-notes">
+          <div class="notes-header">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+              <polyline points="10 9 9 9 8 9"></polyline>
+            </svg>
+            <h3>Technical Approach & Design Decisions</h3>
+          </div>
+          <div class="notes-grid">
+            <div class="note-card">
+              <h4>YouTube Iframe Player API</h4>
+              <p>Controls playback states directly from the browser window. The script asynchronously loads the script
+                loader (`youtube.com/iframe_api`) and binds to the player's event states (`onReady`, `onStateChange`).
+              </p>
+            </div>
+            <div class="note-card">
+              <h4>Sub-second Sync Loop</h4>
+              <p>Active highlights are updated by polling the active playing offset every 200ms when the video is
+                playing, matching current time ranges against chapter definitions. This resolves lag issues with browser
+                timers.</p>
+            </div>
+            <div class="note-card">
+              <h4>Simulated Semantic Parser</h4>
+              <p>A procedural analysis simulation shows semantic chunking processes, transcript word counts, and
+                generates genuine JSON schema chapters for known video IDs, complete with responsive sample integration
+                codes.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Task 3 Content -->
+      <section id="task3" class="task-section">
+        <div class="section-header">
+          <div class="header-main">
+            <span class="section-tag">Task 3</span>
+            <h2>Lead Capture Overlay Trigger</h2>
+            <p class="section-desc">Track active viewing engagement. Playback pauses and locks after exactly 6 seconds
+              of playtime, launching a sleek glassmorphic modal requesting details before resuming playback.</p>
+          </div>
+        </div>
+
+        <div class="task-grid">
+          <!-- Video Section Left Column -->
+          <div class="player-column">
+            <div class="player-wrapper-overlay" id="overlayPlayerContainer">
+              <!-- Overlay Video Embed -->
+              <div id="youtubePlayerOverlay"></div>
+
+              <!-- Lead Capture Overlay Panel -->
+              <div class="lead-overlay" id="leadOverlayPanel">
+                <div class="lead-modal">
+                  <div class="lead-modal-header">
+                    <div class="modal-icon">
+                      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"></path>
+                        <line x1="4" y1="22" x2="4" y2="15"></line>
+                      </svg>
+                    </div>
+                    <h3>Unlock Premium Content</h3>
+                    <p>Enter your details below to continue watching this presentation.</p>
+                  </div>
+
+                  <form class="lead-form" id="leadModalForm">
+                    <div class="form-group">
+                      <label for="leadName">Full Name</label>
+                      <input type="text" id="leadName" placeholder="John Doe" required>
+                      <span class="error-msg" id="nameError">Please enter your name.</span>
+                    </div>
+
+                    <div class="form-row">
+                      <div class="form-group">
+                        <label for="leadEmail">Email Address</label>
+                        <input type="email" id="leadEmail" placeholder="john@company.com" required>
+                        <span class="error-msg" id="emailError">Please enter a valid email.</span>
+                      </div>
+
+                      <div class="form-group">
+                        <label for="leadPhone">Phone Number</label>
+                        <input type="tel" id="leadPhone" placeholder="9876543210" required>
+                        <span class="error-msg" id="phoneError">Enter a valid 10-digit number.</span>
+                      </div>
+                    </div>
+
+                    <button type="submit" class="btn-primary form-submit">
+                      <span>Submit & Resume Playback</span>
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                      </svg>
+                    </button>
+                  </form>
+
+                  <!-- Success Screen inside Modal -->
+                  <div class="modal-success" id="leadModalSuccess">
+                    <div class="success-icon">
+                      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="3"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                      </svg>
+                    </div>
+                    <h3>Verification Successful!</h3>
+                    <p>Thank you. Your playback is resuming automatically in 3 seconds...</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Configuration and Debug Controls Panel Right Column -->
+          <div class="controls-column">
+            <div class="panel-header">
+              <h3>Lead Trigger Settings</h3>
+              <span class="badge badge-purple">Configuration</span>
+            </div>
+
+            <div class="control-card">
+              <div class="settings-group">
+                <label for="triggerDelay">Trigger Time Limit (Seconds)</label>
+                <div class="input-stepper">
+                  <button class="step-btn" id="btnStepDown">-</button>
+                  <input type="number" id="triggerDelay" value="6" min="1" max="60">
+                  <button class="step-btn" id="btnStepUp">+</button>
+                </div>
+                <span class="control-help">Customize the trigger duration to test faster or longer playback
+                  thresholds.</span>
+              </div>
+
+              <hr class="control-divider">
+
+              <div class="settings-group">
+                <label>Status Monitor</label>
+                <div class="status-panel">
+                  <div class="status-row">
+                    <span>Status:</span>
+                    <span class="status-val text-yellow" id="triggerStatus">Idle</span>
+                  </div>
+                  <div class="status-row">
+                    <span>Current Playtime:</span>
+                    <span class="status-val text-indigo" id="overlayPlaytime">0.0s</span>
+                  </div>
+                  <div class="status-row">
+                    <span>Lead Captured:</span>
+                    <span class="status-val text-red" id="overlayCaptured">No</span>
+                  </div>
+                </div>
+              </div>
+
+              <button class="btn-secondary" id="btnResetOverlay">
+                <span>Reset Trigger State</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Technical Analysis Area -->
+        <div class="tech-notes">
+          <div class="notes-header">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+              <polyline points="10 9 9 9 8 9"></polyline>
+            </svg>
+            <h3>Technical Approach & Design Decisions</h3>
+          </div>
+          <div class="notes-grid">
+            <div class="note-card">
+              <h4>Overlay Focus Trapping</h4>
+              <p>When the modal launches, the interactive elements inside the modal are focused and player keyboard
+                commands are trapped, preventing user bypass by simply tabbing out or hitting space/enter on the video.
+              </p>
+            </div>
+            <div class="note-card">
+              <h4>Regex Phone & Email Filters</h4>
+              <p>Email input matches exact domain structure, and phone field ensures a proper 10-digit format. Field
+                validation messages animate in red smoothly underneath active labels rather than using alert windows.
+              </p>
+            </div>
+            <div class="note-card">
+              <h4>Smooth State Restoration</h4>
+              <p>On submit, validation hides inputs, displays a tick icon, and runs a 3-second visual countdown. On
+                timer completion, the modal collapses back into the background, and player resumes seamlessly.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- YouTube Iframe API Loader -->
+  <script src="https://www.youtube.com/iframe_api"></script>
+  <script src="app.js?v=1.0.1"></script>
+</body>
+
+</html>
